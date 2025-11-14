@@ -1,0 +1,14 @@
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/bin/Debug/net9.0/Exercio2
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/bin/Debug/net9.0/Exercio2.deps.json
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/bin/Debug/net9.0/Exercio2.runtimeconfig.json
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/bin/Debug/net9.0/Exercio2.dll
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/bin/Debug/net9.0/Exercio2.pdb
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/obj/Debug/net9.0/Exercio2.GeneratedMSBuildEditorConfig.editorconfig
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/obj/Debug/net9.0/Exercio2.AssemblyInfoInputs.cache
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/obj/Debug/net9.0/Exercio2.AssemblyInfo.cs
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/obj/Debug/net9.0/Exercio2.csproj.CoreCompileInputs.cache
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/obj/Debug/net9.0/Exercio2.dll
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/obj/Debug/net9.0/refint/Exercio2.dll
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/obj/Debug/net9.0/Exercio2.pdb
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/obj/Debug/net9.0/Exercio2.genruntimeconfig.cache
+/home/nicolas/Documentos/EstruturaCondicional/Exercio2/obj/Debug/net9.0/ref/Exercio2.dll
